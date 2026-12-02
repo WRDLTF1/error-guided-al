@@ -1,4 +1,4 @@
-# Reproduction scope of this release candidate
+# Reproduction scope
 
 ## Working without the private research workspace
 
@@ -24,7 +24,7 @@ relative-MSE evaluation operator. The source components are included:
 
 The original orchestration scripts validate historical reports, source hashes
 and saved intermediate runs. Those archival dependencies are not all included
-in this compact candidate, so these scripts are provided for provenance and
+in this compact release, so these scripts are provided for provenance and
 are **not advertised as fresh-clone command-line entry points**. The same
 qualification applies to historical control/diagnostic wrappers. A portable
 NLL acquisition entry point and complete automated reruns of every supporting
@@ -52,8 +52,10 @@ establish the paper's numerical performance or replace full training.
 
 ## Publication state
 
-This candidate has no remote repository URL and no selected license. Do not
-replace the manuscript's availability statement with an invented URL. Once
-the author chooses the account and approves the release contents, publish the
-source and assets, verify anonymous downloads, and then update the statement
-to the working repository and release links.
+The source is published at https://github.com/WRDLTF1/error-guided-al and the
+four local dataset archives are attached to
+https://github.com/WRDLTF1/error-guided-al/releases/tag/v0.1.0.
+Anonymous access to the checksum file, the four download endpoints and the
+tagged source archive was verified on 2026-12-02. Dataset payloads were checked
+locally; they were not downloaded again during the anonymous-access check.
+No software license has been selected.

@@ -12,8 +12,10 @@ The current method identifier is **`residual_tail_static_allocation`**.
 `residual_tail` is an earlier variant and must not be substituted for the
 proposed method. Target-mass Random is `target_mass_random`.
 
-This directory is a prepared release candidate, not a published release.
-No software license has been selected for this candidate.
+The code and benchmark data are published in
+[release v0.1.0](https://github.com/WRDLTF1/error-guided-al/releases/tag/v0.1.0).
+See `docs/REPRODUCTION.md` for supported entry points and historical-runner
+dependencies. No software license has been selected.
 
 ## Verify the reported results without training
 
@@ -45,18 +47,18 @@ train many probe and final models; the short code tests are not paper results.
 
 ## Data
 
-The prepared release assets contain the exact local numerical datasets:
+The release assets contain the exact local numerical datasets:
 
-- `burgers-main.zip`: three medium-mixture datasets, seeds 42–44.
-- `ce-main.zip`: the shared CE dataset.
-- `darcy-main.zip`: the shared Darcy dataset.
-- `burgers-imbalance.zip`: mild and severe Burgers datasets, seeds 42–44.
+- [burgers-main.zip](https://github.com/WRDLTF1/error-guided-al/releases/download/v0.1.0/burgers-main.zip): three medium-mixture datasets, seeds 42–44.
+- [ce-main.zip](https://github.com/WRDLTF1/error-guided-al/releases/download/v0.1.0/ce-main.zip): the shared CE dataset.
+- [darcy-main.zip](https://github.com/WRDLTF1/error-guided-al/releases/download/v0.1.0/darcy-main.zip): the shared Darcy dataset.
+- [burgers-imbalance.zip](https://github.com/WRDLTF1/error-guided-al/releases/download/v0.1.0/burgers-imbalance.zip): mild and severe Burgers datasets, seeds 42–44.
 
 Extract each required asset **at the repository root**; each archive contains
 `tailrisk_al/data/...`. `configs/datasets.json` records sizes and SHA-256 hashes.
 Run `python scripts/verify_datasets.py` after extracting all four assets.
-These assets have been prepared locally; download links will be added after
-the repository and release have actually been published.
+The published [SHA256SUMS.txt](https://github.com/WRDLTF1/error-guided-al/releases/download/v0.1.0/SHA256SUMS.txt)
+provides SHA-256 checksums for the four archives.
 
 CNS raw files remain at the official [PDEBench source](https://doi.org/10.18419/darus-2986).
 Use `tailrisk_al/cns_data.py` for downloading, checksum verification and
@@ -79,7 +81,7 @@ checks the published local dataset hash before training.
 
 The NLL baseline has a separate training protocol. Its original implementations
 and frozen configurations are included; do not replace it with ensemble
-uncertainty or run it under the relative-MSE probe schedule. The release-candidate
+uncertainty or run it under the relative-MSE probe schedule. The reproduction
 scope and historical-runner dependencies are detailed in `docs/REPRODUCTION.md`.
 
 ## Code map

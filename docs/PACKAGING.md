@@ -16,4 +16,5 @@ anchor-dataset path in place of a machine-specific absolute path. CNS numerical
 fields, model checkpoints, manuscript drafts and unrelated projects are not
 included. CNS preparation uses the official source and preserves its provenance.
 
-No license has been added and this candidate has not been published to GitHub.
+No license has been added. Code and the four local dataset archives are
+published at https://github.com/WRDLTF1/error-guided-al/releases/tag/v0.1.0.
