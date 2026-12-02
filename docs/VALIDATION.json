@@ -1,0 +1,60 @@
+{
+  "python_files_parsed": 51,
+  "original_source_files_unchanged": 39,
+  "training_duration_manifest": "passed",
+  "numerical_results": {
+    "status": "passed",
+    "primary_policy_cells": 672,
+    "nll_cells": 96,
+    "verified_data_files": 31,
+    "summaries": [
+      {
+        "architecture": "DeepONet",
+        "metric": "relative_l2",
+        "mean_paired_gain_percent": 0.6425849258664335,
+        "conditional_seed_percentile_range": [
+          0.08954307769782183,
+          1.1300253255045756
+        ]
+      },
+      {
+        "architecture": "DeepONet",
+        "metric": "relative_l2_cvar90",
+        "mean_paired_gain_percent": 2.862571009527844,
+        "conditional_seed_percentile_range": [
+          1.6928315712710549,
+          3.8986347238055354
+        ]
+      },
+      {
+        "architecture": "FNO",
+        "metric": "relative_l2",
+        "mean_paired_gain_percent": 5.249946221894138,
+        "conditional_seed_percentile_range": [
+          4.429821995664042,
+          6.041650400861431
+        ]
+      },
+      {
+        "architecture": "FNO",
+        "metric": "relative_l2_cvar90",
+        "mean_paired_gain_percent": 10.018133694983453,
+        "conditional_seed_percentile_range": [
+          9.237399698483227,
+          10.868479929866528
+        ]
+      }
+    ]
+  },
+  "portable_tests": {
+    "passed": 61,
+    "skipped_original_workspace_audit": 1
+  },
+  "training_duration_reconstruction": "passed",
+  "launcher_configurations_checked": 144,
+  "frozen_npz_checksums_verified": 11,
+  "local_path_and_secret_pattern_scan": "no matches (heuristic scan)",
+  "full_training_rerun": false,
+  "license_added": false,
+  "published_online": false
+}

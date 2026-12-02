@@ -1,0 +1,57 @@
+{
+  "tailrisk_al/data/burgers_medium_seed42.npz": {
+    "sha256": "d456034367c9d451c578828b1057861fd13887948f313e1a281bcc15784fd854",
+    "bytes": 10947902,
+    "asset": "burgers-main.zip"
+  },
+  "tailrisk_al/data/burgers_medium_seed43.npz": {
+    "sha256": "a2fdac8938d7b8ac0552d4b3072273d76d8aa6c352e324e73bd319573516db5e",
+    "bytes": 10952214,
+    "asset": "burgers-main.zip"
+  },
+  "tailrisk_al/data/burgers_medium_seed44.npz": {
+    "sha256": "1e937600efeaf1c890659c50f6225d42d3b50e81c7225a9b1e87f886e297d57c",
+    "bytes": 10959077,
+    "asset": "burgers-main.zip"
+  },
+  "tailrisk_al/data/ce_medium_train10000_seed42.npz": {
+    "sha256": "31a1dadb006d9e246219f2602bcca9c8862e856afb9a0b7be4769a9bbcd87b35",
+    "bytes": 17365622,
+    "asset": "ce-main.zip"
+  },
+  "tailrisk_al/data/darcy_medium_seed42.npz": {
+    "sha256": "2ab0fab93ca049852e714bba805df865c6b0d013fcfc125bb0d8bc08dd3a3e3c",
+    "bytes": 89871919,
+    "asset": "darcy-main.zip"
+  },
+  "tailrisk_al/data/burgers_mild_seed42.npz": {
+    "sha256": "ea07cd1cc9912540789c8b841173cfd5ed439e1f80e09dd03980531c9145c023",
+    "bytes": 11037448,
+    "asset": "burgers-imbalance.zip"
+  },
+  "tailrisk_al/data/burgers_mild_seed43.npz": {
+    "sha256": "977d5c354ee38e228227364e1eb67769aaf807d9743381177f1089a21caa3e80",
+    "bytes": 11039974,
+    "asset": "burgers-imbalance.zip"
+  },
+  "tailrisk_al/data/burgers_mild_seed44.npz": {
+    "sha256": "7847596f787bbd09c694a302be83c18c27b526a23c14156e5a6a6da398a4e1e4",
+    "bytes": 11044400,
+    "asset": "burgers-imbalance.zip"
+  },
+  "tailrisk_al/data/burgers_severe_seed42.npz": {
+    "sha256": "37da754a4e697143a4bafa313f510bfc0cc175a50b8b9ab23af79093206e7814",
+    "bytes": 10876310,
+    "asset": "burgers-imbalance.zip"
+  },
+  "tailrisk_al/data/burgers_severe_seed43.npz": {
+    "sha256": "a823ed035d24971892d9f1e4314e1bae90f0b04d8e2906b15a18ff80ebe3d439",
+    "bytes": 10878067,
+    "asset": "burgers-imbalance.zip"
+  },
+  "tailrisk_al/data/burgers_severe_seed44.npz": {
+    "sha256": "5ab32980b2ff3aa59dfcc257dbe72f69d6f01242cfa58ef155795138ea0f7ef4",
+    "bytes": 10884857,
+    "asset": "burgers-imbalance.zip"
+  }
+}

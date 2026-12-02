@@ -1,0 +1,7 @@
+architecture,method,baseline,mean_paired_gain_percent
+DeepONet,residual_tail_static_allocation,random,10.101681000594368
+DeepONet,residual_tail_static_allocation,target_mass_random,2.862571009527844
+DeepONet,target_mass_random,random,7.497004993493941
+FNO,residual_tail_static_allocation,random,24.894061581870194
+FNO,residual_tail_static_allocation,target_mass_random,10.018133694983453
+FNO,target_mass_random,random,17.453249588326

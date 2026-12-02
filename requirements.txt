@@ -1,0 +1,8 @@
+# Versions in the checked local research environment; install PyTorch for your device first.
+numpy==2.0.1
+scipy==1.13.1
+scikit-learn==1.6.1
+h5py==3.14.0
+matplotlib==3.9.4
+threadpoolctl==3.6.0
+torch==2.5.0

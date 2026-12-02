@@ -1,0 +1,160 @@
+{
+  "protocol": "Fixed current selections; fresh 800-epoch cosine schedule; validation every 40 epochs",
+  "code_sha256": {
+    "audit_convergence.py": "4539d75edbff8045fcf8977c3efa166b82ed9c98270fae674714d45db14d245f",
+    "model.py": "c8147792e451bbd6653662c2d8a83c0dd7bf7992de558a69f442eb4a0adfda28",
+    "run_burgers.py": "e3b9ca2a16f9bc826259451badc2e671efa1fa6f8c9d2115b8abc622f86dcb1a",
+    "burgers_data.py": "411bce5996cd61c71f331d125f0be55ebbf45a4db226d7fc442a4a5d8531dcee"
+  },
+  "datasets_sha256": {
+    "burgers_medium_seed42.npz": "d456034367c9d451c578828b1057861fd13887948f313e1a281bcc15784fd854",
+    "burgers_medium_seed43.npz": "a2fdac8938d7b8ac0552d4b3072273d76d8aa6c352e324e73bd319573516db5e",
+    "burgers_medium_seed44.npz": "1e937600efeaf1c890659c50f6225d42d3b50e81c7225a9b1e87f886e297d57c"
+  },
+  "jobs": [
+    {
+      "seed": 42,
+      "budget": 1024,
+      "method": "residual_tail_static_allocation",
+      "source_sha256": "008e993d361cd38027765940e3b53b27550deef9950d4d5a5005f4a1db613a54",
+      "audit_result_sha256": "61f2da44bef3af030cb6cd139cc9d36f1f83f01ba2c5fc5b3bc66e4e323697aa",
+      "source": "tailrisk_al/runs/burgers_medium_controlled_ablations_seed42/residual_tail_static_allocation/budget_1024/result.json"
+    },
+    {
+      "seed": 42,
+      "budget": 1024,
+      "method": "target_mass_random",
+      "source_sha256": "d4108b33c05ce433a829b952507646b9056a9f5569e87360ccdb3150d3360f96",
+      "audit_result_sha256": "b716101e9bfdf8dbad9db441dfa4d73cc911b26845d6915858300ad7872947b1",
+      "source": "tailrisk_al/runs/burgers_medium_target_mass_seed42/target_mass_random/budget_1024/result.json"
+    },
+    {
+      "seed": 42,
+      "budget": 1024,
+      "method": "ensemble_uncertainty",
+      "source_sha256": "31a1b4e8a7748ffc8ecfec49db906125aea7f4eda87a80df3dd3cbabaaaedaf7",
+      "audit_result_sha256": "64275a7313e2db834afab1c595956c3fbe9cb4436211905febfd4251d8068e2a",
+      "source": "tailrisk_al/runs/burgers_medium_standard_baselines_seed42/ensemble_uncertainty/budget_1024/result.json"
+    },
+    {
+      "seed": 42,
+      "budget": 4096,
+      "method": "residual_tail_static_allocation",
+      "source_sha256": "c34ec4657dc497c5add051064351291b487582dea74b29f54371c5d2908d3541",
+      "audit_result_sha256": "55fc5f73d9ca38f52f951a72d0cd34926d77480192a4c9b8d8bb50460b47631b",
+      "source": "tailrisk_al/runs/static_high_budget_confirmation/burgers_seed42_static_b4096/residual_tail_static_allocation/budget_4096/result.json"
+    },
+    {
+      "seed": 42,
+      "budget": 4096,
+      "method": "target_mass_random",
+      "source_sha256": "efba147e2c0b78f9a0867e2b157a525f287234282c40fbea098ca6e5e1d40ec2",
+      "audit_result_sha256": "2f1add4756184e5511670ea05b48343cc9c3c688a982bfa68f8cd3b89109eb96",
+      "source": "tailrisk_al/runs/burgers_medium_target_mass_high_budget_seed42/target_mass_random/budget_4096/result.json"
+    },
+    {
+      "seed": 42,
+      "budget": 4096,
+      "method": "ensemble_uncertainty",
+      "source_sha256": "cacc703f332a8514b13cd5bae59ccc41dab847453719341c9c694a17e21b5129",
+      "audit_result_sha256": "64a30f537bb7c092072d1491924165e3919f17c497e153e4582b1a16a0a60d40",
+      "source": "tailrisk_al/runs/burgers_medium_competitive_high_budget_seed42/ensemble_uncertainty/budget_4096/result.json"
+    },
+    {
+      "seed": 43,
+      "budget": 1024,
+      "method": "residual_tail_static_allocation",
+      "source_sha256": "a29491166e33d807a9a4461ae21e7584e1a7317c59028e39a090d2391cb43c90",
+      "audit_result_sha256": "4da0de519d1e876ddf063c43422e4e763ad76294bdbced82543e294d64062e46",
+      "source": "tailrisk_al/runs/burgers_medium_controlled_ablations_seed43/residual_tail_static_allocation/budget_1024/result.json"
+    },
+    {
+      "seed": 43,
+      "budget": 1024,
+      "method": "target_mass_random",
+      "source_sha256": "2d19c31572f9fd800557cbca6918fb33bc976a73728502de3c6928a6d539697d",
+      "audit_result_sha256": "dc101b5c6cab40aa9fd4805076ae4e054222a3513a7d630f97e5eb83cb6e1911",
+      "source": "tailrisk_al/runs/burgers_medium_retained_gate_seed43/target_mass_random/budget_1024/result.json"
+    },
+    {
+      "seed": 43,
+      "budget": 1024,
+      "method": "ensemble_uncertainty",
+      "source_sha256": "fba8aa2ff1485b571a1dc676bfde504bced069d07794093fd7a2710384636e79",
+      "audit_result_sha256": "2c293eb020be8a9b79670b22246d7a40f1f9dc4d70a4df52d24a3b848532afe6",
+      "source": "tailrisk_al/runs/burgers_medium_retained_gate_seed43/ensemble_uncertainty/budget_1024/result.json"
+    },
+    {
+      "seed": 43,
+      "budget": 4096,
+      "method": "residual_tail_static_allocation",
+      "source_sha256": "56c4ae552dd891632246f34d9c0e602cb126beca52c3a70683f86bdb89f26cb7",
+      "audit_result_sha256": "45cbf3e6335d366b381d40a77eec7e5995043cfc3220656d4ecfed56db51b3a9",
+      "source": "tailrisk_al/runs/static_high_budget_confirmation/burgers_seed43_static_b4096/residual_tail_static_allocation/budget_4096/result.json"
+    },
+    {
+      "seed": 43,
+      "budget": 4096,
+      "method": "target_mass_random",
+      "source_sha256": "b833f9c5daf9e2dc3bdd74346043ac8c4a92347a5b93f3c5929e1fea35469f19",
+      "audit_result_sha256": "15cc5300b2c942b87282881004587801c1672dab9eb197b58e14e1c72fa7b095",
+      "source": "tailrisk_al/runs/burgers_medium_retained_high_budget_seed43/target_mass_random/budget_4096/result.json"
+    },
+    {
+      "seed": 43,
+      "budget": 4096,
+      "method": "ensemble_uncertainty",
+      "source_sha256": "8bdf1914e6d99663ce8a5369d562162e4ffda5a66ea2e2fbea24087e236e5b24",
+      "audit_result_sha256": "9c376059782131ff9892e834b15fdc9d59773bebc83c0470f7ea29f05df6bde8",
+      "source": "tailrisk_al/runs/burgers_medium_retained_high_budget_seed43/ensemble_uncertainty/budget_4096/result.json"
+    },
+    {
+      "seed": 44,
+      "budget": 1024,
+      "method": "residual_tail_static_allocation",
+      "source_sha256": "aa393a3955ae50db8a8dbbc485d3eeaf0383d8cad8ec1f0d8d48bce9e51608b3",
+      "audit_result_sha256": "ab03385590cfc11e48a64d954ec3c3c8b819c01c76cafe4fc2826296a98dba4b",
+      "source": "tailrisk_al/runs/burgers_medium_controlled_ablations_seed44/residual_tail_static_allocation/budget_1024/result.json"
+    },
+    {
+      "seed": 44,
+      "budget": 1024,
+      "method": "target_mass_random",
+      "source_sha256": "39911fcc76644ff2a9f15a05cd4decda9ebb9afa591c1424f9207ae4d07e0ca4",
+      "audit_result_sha256": "0f756b1ff8aa27aedf421f4b430aa5b651b25141605240a63a576114c0476474",
+      "source": "tailrisk_al/runs/burgers_medium_retained_gate_seed44/target_mass_random/budget_1024/result.json"
+    },
+    {
+      "seed": 44,
+      "budget": 1024,
+      "method": "ensemble_uncertainty",
+      "source_sha256": "85f88d726c39832cb96221c5535825466126c591482745bd4a17a216153bb162",
+      "audit_result_sha256": "7f118655b032ca2a4493449e4c76de48b3f1593a741ed033f210aded1addf5d8",
+      "source": "tailrisk_al/runs/burgers_medium_retained_gate_seed44/ensemble_uncertainty/budget_1024/result.json"
+    },
+    {
+      "seed": 44,
+      "budget": 4096,
+      "method": "residual_tail_static_allocation",
+      "source_sha256": "ae232410ed4e8b6fec77023a1aa82cded186dd94e62dae5bc7888fef367b8ff6",
+      "audit_result_sha256": "6974646ace4a2ffb018870443ea53766870800d367eadec15909c444e4f3a742",
+      "source": "tailrisk_al/runs/static_high_budget_confirmation/burgers_seed44_static_b4096/residual_tail_static_allocation/budget_4096/result.json"
+    },
+    {
+      "seed": 44,
+      "budget": 4096,
+      "method": "target_mass_random",
+      "source_sha256": "b8ee8dd0cbd5c8905b55d188e66365a91ccdb4a56194369f7fea9925ffb8ad1c",
+      "audit_result_sha256": "074b2ec8828e7f3667ad0f943b54534535e017406f75a752e038b65deca13430",
+      "source": "tailrisk_al/runs/burgers_medium_retained_high_budget_seed44/target_mass_random/budget_4096/result.json"
+    },
+    {
+      "seed": 44,
+      "budget": 4096,
+      "method": "ensemble_uncertainty",
+      "source_sha256": "be97a6b334d0cf9c474172fd8b24f2817bbd3fe778a6af5d8b4782e6bede6a6d",
+      "audit_result_sha256": "c6a9a91ea32efa8d14d95397602af5a3e8e7e760a3a7ffec58845f3cd0ca194a",
+      "source": "tailrisk_al/runs/burgers_medium_retained_high_budget_seed44/ensemble_uncertainty/budget_4096/result.json"
+    }
+  ]
+}

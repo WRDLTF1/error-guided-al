@@ -1,0 +1,26 @@
+dataset,split_or_policy,source,count,total,proportion
+Burgers seed 42,Candidate pool,R0,5000,10000,0.5
+Burgers seed 42,Candidate pool,R1,2500,10000,0.25
+Burgers seed 42,Candidate pool,R2,1200,10000,0.12
+Burgers seed 42,Candidate pool,R3,800,10000,0.08
+Burgers seed 42,Candidate pool,R4,500,10000,0.05
+Burgers seed 42,Validation,R0,200,1000,0.2
+Burgers seed 42,Validation,R1,200,1000,0.2
+Burgers seed 42,Validation,R2,200,1000,0.2
+Burgers seed 42,Validation,R3,200,1000,0.2
+Burgers seed 42,Validation,R4,200,1000,0.2
+Burgers seed 42,Test,R0,200,1000,0.2
+Burgers seed 42,Test,R1,200,1000,0.2
+Burgers seed 42,Test,R2,200,1000,0.2
+Burgers seed 42,Test,R3,200,1000,0.2
+Burgers seed 42,Test,R4,200,1000,0.2
+Burgers seed 42,Error-Guided AL,R0,129,1024,0.1259765625
+Burgers seed 42,Error-Guided AL,R1,279,1024,0.2724609375
+Burgers seed 42,Error-Guided AL,R2,230,1024,0.224609375
+Burgers seed 42,Error-Guided AL,R3,161,1024,0.1572265625
+Burgers seed 42,Error-Guided AL,R4,225,1024,0.2197265625
+Burgers seed 42,Target-mass Random,R0,240,1024,0.234375
+Burgers seed 42,Target-mass Random,R1,208,1024,0.203125
+Burgers seed 42,Target-mass Random,R2,211,1024,0.2060546875
+Burgers seed 42,Target-mass Random,R3,195,1024,0.1904296875
+Burgers seed 42,Target-mass Random,R4,170,1024,0.166015625

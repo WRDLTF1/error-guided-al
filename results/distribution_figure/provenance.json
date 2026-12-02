@@ -1,0 +1,16 @@
+{
+  "source_sha256": {
+    "reports/solution_diagnostics_v1/sample_errors.csv": "edbd2492daaa884bbfd62a4abd2c6268eaf1b5aaa54a45b51baaeb6ffd817e63",
+    "burgers_data.py": "411bce5996cd61c71f331d125f0be55ebbf45a4db226d7fc442a4a5d8531dcee"
+  },
+  "setting": "Burgers; DeepONet; Target-mass Random; B=1024; seeds 42,43,44; all 200 test examples per source per seed",
+  "purpose": "Retrospective prediction-difficulty diagnostic, not an acquisition signal or intrinsic hardness ranking",
+  "source_names": [
+    "Smooth / low gradient",
+    "Smooth / high amplitude",
+    "Persistent multiscale",
+    "Localized steep",
+    "Mixed near-shock"
+  ],
+  "new_training": false
+}

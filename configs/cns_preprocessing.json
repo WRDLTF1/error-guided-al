@@ -1,0 +1,255 @@
+{
+  "benchmark": "PDEBench 1D compressible Navier-Stokes",
+  "channel_order": [
+    "density",
+    "pressure",
+    "Vx"
+  ],
+  "channel_scales_from_train_t0_rms": [
+    6.614810943603516,
+    66.21813201904297,
+    0.5887308716773987
+  ],
+  "context_order": [
+    "log10_eta",
+    "is_transmissive",
+    "is_shock_initial_condition"
+  ],
+  "model_resolution": 128,
+  "normalization": "per_channel_train_input_rms_no_centering",
+  "operator": "(density, pressure, Vx) at t=0 -> same state at common t=0.4",
+  "physical_channel_stats_before_normalization": {
+    "test": {
+      "input_max": [
+        19.618999481201172,
+        192.74005126953125,
+        2.4366376399993896
+      ],
+      "input_min": [
+        1.0013093948364258,
+        10.005717277526855,
+        -2.456876754760742
+      ],
+      "input_rms": [
+        6.410169822075852,
+        63.689593913688036,
+        0.6773434177690842
+      ],
+      "output_max": [
+        38.394248962402344,
+        194.72874450683594,
+        4.532783508300781
+      ],
+      "output_min": [
+        0.6416468620300293,
+        4.235778331756592,
+        -2.19681978225708
+      ],
+      "output_rms": [
+        6.566133199615554,
+        63.01083786165142,
+        0.8170909177049401
+      ]
+    },
+    "train": {
+      "input_max": [
+        19.88526153564453,
+        198.85263061523438,
+        2.6692543029785156
+      ],
+      "input_min": [
+        1.001376986503601,
+        10.02004623413086,
+        -2.6659095287323
+      ],
+      "input_rms": [
+        6.614811115230787,
+        66.21813026308114,
+        0.5887308955660552
+      ],
+      "output_max": [
+        46.61319351196289,
+        210.43759155273438,
+        4.968725204467773
+      ],
+      "output_min": [
+        0.34519147872924805,
+        2.5340545177459717,
+        -2.5341765880584717
+      ],
+      "output_rms": [
+        6.734741978350345,
+        65.52050886302358,
+        0.569439098100509
+      ]
+    },
+    "val": {
+      "input_max": [
+        19.57357406616211,
+        183.45599365234375,
+        2.4452617168426514
+      ],
+      "input_min": [
+        1.002004623413086,
+        10.059097290039062,
+        -2.6659095287323
+      ],
+      "input_rms": [
+        6.166578092998017,
+        65.15937488587755,
+        0.6758083774775521
+      ],
+      "output_max": [
+        34.615116119384766,
+        218.51333618164062,
+        4.836639404296875
+      ],
+      "output_min": [
+        0.5636429190635681,
+        4.322812080383301,
+        -2.2502822875976562
+      ],
+      "output_rms": [
+        6.313037133659687,
+        64.7553146564167,
+        0.8557980928240384
+      ]
+    }
+  },
+  "regime_names": [
+    "periodic_random_eta_1e-1",
+    "periodic_random_eta_1e-2",
+    "periodic_random_eta_1e-8",
+    "transmissive_random_eta_1e-8",
+    "transmissive_shock_eta_1e-8"
+  ],
+  "seed": 42,
+  "source_doi": "10.18419/darus-2986",
+  "source_resolution": 1024,
+  "source_time_info": [
+    {
+      "actual_target_time": 0.3999999761581421,
+      "coordinate_time_steps": 102,
+      "filename": "1D_CFD_Rand_Eta0.1_Zeta0.1_periodic_Train.hdf5",
+      "hdf5_attrs": {
+        "eta": 0.1,
+        "zeta": 0.1
+      },
+      "state_time_steps": 101,
+      "stored_final_time": 1.0,
+      "stored_initial_time": 0.0,
+      "target_index": 40
+    },
+    {
+      "actual_target_time": 0.3999999761581421,
+      "coordinate_time_steps": 102,
+      "filename": "1D_CFD_Rand_Eta0.01_Zeta0.01_periodic_Train.hdf5",
+      "hdf5_attrs": {
+        "eta": 0.01,
+        "zeta": 0.01
+      },
+      "state_time_steps": 101,
+      "stored_final_time": 1.0,
+      "stored_initial_time": 0.0,
+      "target_index": 40
+    },
+    {
+      "actual_target_time": 0.3999999761581421,
+      "coordinate_time_steps": 102,
+      "filename": "1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_periodic_Train.hdf5",
+      "hdf5_attrs": {
+        "eta": 0.001,
+        "zeta": 0.001
+      },
+      "state_time_steps": 101,
+      "stored_final_time": 1.0,
+      "stored_initial_time": 0.0,
+      "target_index": 40
+    },
+    {
+      "actual_target_time": 0.3999999761581421,
+      "coordinate_time_steps": 102,
+      "filename": "1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+      "hdf5_attrs": {},
+      "state_time_steps": 101,
+      "stored_final_time": 1.0,
+      "stored_initial_time": 0.0,
+      "target_index": 40
+    },
+    {
+      "actual_target_time": 0.3999999761581421,
+      "coordinate_time_steps": 82,
+      "filename": "1D_CFD_Shock_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+      "hdf5_attrs": {},
+      "state_time_steps": 81,
+      "stored_final_time": 0.3999999761581421,
+      "stored_initial_time": 0.0,
+      "target_index": 80
+    }
+  ],
+  "sources": [
+    {
+      "boundary": "periodic",
+      "eta": 0.1,
+      "filename": "1D_CFD_Rand_Eta0.1_Zeta0.1_periodic_Train.hdf5",
+      "initial_condition": "random",
+      "md5": "45655bd77d006ab539c52b7fbcf099b9",
+      "url": "https://darus.uni-stuttgart.de/api/access/datafile/164668"
+    },
+    {
+      "boundary": "periodic",
+      "eta": 0.01,
+      "filename": "1D_CFD_Rand_Eta0.01_Zeta0.01_periodic_Train.hdf5",
+      "initial_condition": "random",
+      "md5": "2fdd00138f1d7abc794fb953021a9f43",
+      "url": "https://darus.uni-stuttgart.de/api/access/datafile/164672"
+    },
+    {
+      "boundary": "periodic",
+      "eta": 1e-08,
+      "filename": "1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_periodic_Train.hdf5",
+      "initial_condition": "random",
+      "md5": "ad22fe08b8abc721179dbb34f2cc8b2a",
+      "url": "https://darus.uni-stuttgart.de/api/access/datafile/135485"
+    },
+    {
+      "boundary": "transmissive",
+      "eta": 1e-08,
+      "filename": "1D_CFD_Rand_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+      "initial_condition": "random",
+      "md5": "79857a11ad9a69d77b8cf249a1c72d06",
+      "url": "https://darus.uni-stuttgart.de/api/access/datafile/133155"
+    },
+    {
+      "boundary": "transmissive",
+      "eta": 1e-08,
+      "filename": "1D_CFD_Shock_Eta1.e-8_Zeta1.e-8_trans_Train.hdf5",
+      "initial_condition": "shock",
+      "md5": "08dffc3d84033c7574a70614703dd753",
+      "url": "https://darus.uni-stuttgart.de/api/access/datafile/133156"
+    }
+  ],
+  "spatial_stride": 8,
+  "target_time": 0.4,
+  "test_counts": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ],
+  "train_counts": [
+    5000,
+    2500,
+    1200,
+    800,
+    500
+  ],
+  "val_counts": [
+    200,
+    200,
+    200,
+    200,
+    200
+  ]
+}

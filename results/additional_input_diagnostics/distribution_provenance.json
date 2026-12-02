@@ -1,0 +1,171 @@
+{
+  "source_sha256": {
+    "tailrisk_al/data/ce_medium_train10000_seed42.npz": "31a1dadb006d9e246219f2602bcca9c8862e856afb9a0b7be4769a9bbcd87b35",
+    "tailrisk_al/data/burgers_medium_seed42.npz": "d456034367c9d451c578828b1057861fd13887948f313e1a281bcc15784fd854",
+    "tailrisk_al/data/burgers_medium_seed43.npz": "a2fdac8938d7b8ac0552d4b3072273d76d8aa6c352e324e73bd319573516db5e",
+    "tailrisk_al/data/burgers_medium_seed44.npz": "1e937600efeaf1c890659c50f6225d42d3b50e81c7225a9b1e87f886e297d57c",
+    "tailrisk_al/data/darcy_medium_seed42.npz": "2ab0fab93ca049852e714bba805df865c6b0d013fcfc125bb0d8bc08dd3a3e3c",
+    "tailrisk_al/data/cns_medium_seed42.npz": "2a0a5a342efd946a397ab284854fc35117dde09464f2da46fd8a8b7e9bd0cf8d",
+    "tailrisk_al/runs/burgers_medium_controlled_ablations_seed42/residual_tail_static_allocation/round_03_acquisition.npz": "cc8334f30bf033e0afb9eb8f7281b04af46d84659e40a5c17665c954ac15b861",
+    "tailrisk_al/runs/burgers_medium_target_mass_seed42/target_mass_random/round_03_acquisition.npz": "c6026a1178831ac06dc4c274aa178febd077b946cf74753f2e75a4eb578e28b1"
+  },
+  "source_counts": {
+    "ce_medium_train10000_seed42.npz": {
+      "train": [
+        5000,
+        2500,
+        1200,
+        800,
+        500
+      ],
+      "val": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "test": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "burgers_medium_seed42.npz": {
+      "train": [
+        5000,
+        2500,
+        1200,
+        800,
+        500
+      ],
+      "val": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "test": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "burgers_medium_seed43.npz": {
+      "train": [
+        5000,
+        2500,
+        1200,
+        800,
+        500
+      ],
+      "val": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "test": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "burgers_medium_seed44.npz": {
+      "train": [
+        5000,
+        2500,
+        1200,
+        800,
+        500
+      ],
+      "val": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "test": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "darcy_medium_seed42.npz": {
+      "train": [
+        5000,
+        2500,
+        1200,
+        800,
+        500
+      ],
+      "val": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "test": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    },
+    "cns_medium_seed42.npz": {
+      "train": [
+        5000,
+        2500,
+        1200,
+        800,
+        500
+      ],
+      "val": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "test": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ]
+    }
+  },
+  "selected_counts": {
+    "Error-Guided AL": [
+      129,
+      279,
+      230,
+      161,
+      225
+    ],
+    "Target-mass Random": [
+      240,
+      208,
+      211,
+      195,
+      170
+    ]
+  },
+  "feature": "RMS of spectral derivative of the initial field on [0,1), zero Nyquist derivative",
+  "example": "Burgers, medium mixture, seed 42; training sets B=1024 with DeepONet acquisition",
+  "selection": "The standard mixture and first prespecified seed illustrate the input distributions, without filtering by error or gain."
+}

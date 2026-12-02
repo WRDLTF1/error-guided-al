@@ -1,0 +1,18 @@
+{
+  "environment.json": "9c24b146cd88e4e747abf07bea8950d57d1369899ea42b9125c5396b62e02589",
+  "fig_training_duration.pdf": "1290d2fcd080c2dcb7a37b16224f6d01619a92e65c2a44efe4c4ea0a0a42be3e",
+  "fig_training_duration.png": "b88c1c2b3f447a2bcef53c5135f27996ca9db8aac7c60b6c0f64f54f136076ee",
+  "fig_training_duration.svg": "2cc6238a8c02ed5d5e2d799f5d5575dbc6c7cc35b16e15972fd39bab9fb58680",
+  "paired_gains_400_800.csv": "f3ac4bbecf385c83e072481f924baa47c623d3ec5ac612c54b814f50e6917701",
+  "provenance.json": "29d23304dfdc6a5f3f4a5b2e3705fb3a3d2f2393445d899a2f6c0d1f1c52f338",
+  "README.txt": "dea241fc2a3557bd2bbe64314e4fee121e49ab91e1ae18c21b107a824c4be488",
+  "reconstruct.py": "55c416436668970df3074943c23df724c3ad64962c35ddefcb75074d8864d2fd",
+  "records.json": "9344febc2e36ab3f6c20bce131e8e9ee11d80d4ce6be5cecd6a032b07a275dab",
+  "test_cells_400_800.csv": "20975a0d7e738020e802630566c27075490a5968218ee12d7e56efdb95281846",
+  "training_validation_histories.csv": "8398f36c1654b61682e3b00a6c2f43ad59d0704933b93614f043ebc906a69216",
+  "code/audit_convergence.py": "4539d75edbff8045fcf8977c3efa166b82ed9c98270fae674714d45db14d245f",
+  "code/burgers_data.py": "411bce5996cd61c71f331d125f0be55ebbf45a4db226d7fc442a4a5d8531dcee",
+  "code/model.py": "c8147792e451bbd6653662c2d8a83c0dd7bf7992de558a69f442eb4a0adfda28",
+  "code/run_audit.py": "c7b17c4e099f6b697f79f092fb00ade2be7951522f13cb85016a520a16103412",
+  "code/run_burgers.py": "e3b9ca2a16f9bc826259451badc2e671efa1fa6f8c9d2115b8abc622f86dcb1a"
+}
